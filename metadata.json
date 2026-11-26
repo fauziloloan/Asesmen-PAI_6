@@ -1,0 +1,6 @@
+{
+  "name": "Tes Sumatif PAI & BP Kelas VI - SD Negeri 2 Loloan Timur",
+  "description": "Aplikasi Tes Sumatif Pendidikan Agama Islam & Budi Pekerti Kelas VI SD Negeri 2 Loloan Timur dengan sinkronisasi Google Spreadsheet, unduh PDF naskah & hasil tes, analisis butir soal, serta panel guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
